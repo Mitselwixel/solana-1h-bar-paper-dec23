@@ -29,6 +29,7 @@ TOP_N = 4                    # at most four holdings at once
 MAX_WEIGHT = 0.25            # harness cap per symbol
 SLIPPAGE_BPS = 300           # generous bound; impact on these pools is tiny
 MIN_HISTORY = 8              # bars needed before the first decision
+assert 0 < MAX_WEIGHT <= 0.25 and TOP_N >= 1  # stay inside harness caps
 
 history = {}                 # symbol -> list of closes (ints, as sent)
 ema24 = {}                   # symbol -> float EMA of closes
